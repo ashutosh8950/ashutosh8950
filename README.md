@@ -46,7 +46,7 @@ The workflow used staged OCR candidates, resizing, rotation/crop deduplication, 
 | Project | What it demonstrates |
 | --- | --- |
 | [TruthScan — Fake News Detector](https://github.com/ashutosh8950/fake-news-detector) | Calibrated five-model ensemble with a stricter grouped evaluation (96.39%, selected Decision Tree), honest out-of-domain testing, a fact-check lookup, a model card, FastAPI, Docker, CI, and deployment |
-| [AI Resume Screener](https://github.com/ashutosh8950/ai-resume-screener) | Resume/JD matching with FastEmbed/ONNX embeddings, TF-IDF, PDF parsing, explainable evidence, Streamlit, and Render deployment |
+| [AI Resume Screener](https://github.com/ashutosh8950/ai-resume-screener) | Resume/JD matching with FastEmbed/ONNX embeddings, TF-IDF, PDF parsing, evidence-based matching, Streamlit, and Render deployment |
 | [TaskPilot](https://github.com/ashutosh8950/TaskPilot) | Full-stack project management with Express, PostgreSQL, JWT, role-based access, and dashboards |
 | [AI AutoReply Chatbot](https://github.com/ashutosh8950/AI-AutoReply-Chatbot) | Python automation, Groq/LLaMA API integration, prompt design, and desktop workflow automation |
 | [ShieldAI Fraud Detection](https://github.com/ashutosh8950/shieldai-fraud-detection) | Imbalanced classification, Random Forest, Flask, SQLite, and risk-dashboard design |
